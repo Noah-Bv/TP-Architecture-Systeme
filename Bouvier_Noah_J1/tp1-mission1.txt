@@ -1,0 +1,30 @@
+TP1 - Mission 1 - sorties depuis adm
+====================================
+$ curl -s http://n1/ | grep -o 'Servi par.*'
+Servi par : <strong>n1</strong></p>
+$ curl -s http://n2/ | grep -o 'Servi par.*'
+Servi par : <strong>n2</strong></p>
+$ curl -sD- -o /dev/null http://n1/health
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Mon, 14 Dec 2026 15:42:25 GMT
+Content-Type: text/plain
+Content-Length: 3
+Connection: keep-alive
+X-Served-By: n1
+
+$ curl -sD- -o /dev/null http://n2/health
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Mon, 14 Dec 2026 15:42:26 GMT
+Content-Type: text/plain
+Content-Length: 3
+Connection: keep-alive
+X-Served-By: n2
+
+
+Question : un client configure sur n1 est-il protégé par l'existence de n2 ?
+Réponse : Non, le client publie vers l'adresse 192.168.56.11, qui appartient a n1 seul.
+Si n1 tombe, rien ne fait répondre n2 a cette adresse. Deux serveurs identiques ne servent a
+rien tant que l'adresse de publication est liée a une machine ; il faut une adresse
+indépendante des nœuds, d'où la mission 2.

@@ -1,0 +1,19 @@
+TP1 - Mission 2 - VIP 192.168.56.100 (www.oreade.lab)
+======================================================
+### n1 : ip -4 addr show enp0s8
+3: enp0s8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    inet 192.168.56.11/24 brd 192.168.56.255 scope global enp0s8
+       valid_lft forever preferred_lft forever
+    inet 192.168.56.100/24 scope global secondary enp0s8
+       valid_lft forever preferred_lft forever
+
+### n2 : ip -4 addr show enp0s8
+3: enp0s8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    inet 192.168.56.12/24 brd 192.168.56.255 scope global enp0s8
+       valid_lft forever preferred_lft forever
+
+### adm : curl -s http://192.168.56.100/ | grep -o 'Servi par.*'
+Servi par : <strong>n1</strong></p>
+
+=> VIP presente sur n1 uniquement (MASTER, priorite 150), n2 en BACKUP (priorite 100).
+=> Depuis le PC hote : Invoke-WebRequest http://192.168.56.100/ -> X-Served-By: n1
