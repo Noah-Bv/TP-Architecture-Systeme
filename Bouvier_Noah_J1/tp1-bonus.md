@@ -1,4 +1,4 @@
-# TP1 — Bonus : répartition de charge ou bascule
+TP1 — Bonus : répartition de charge ou bascule
 
 Le répartiteur nginx est monté sur adm, sur le port 8080, avec le fichier oreade-lb de l'annexe.
 

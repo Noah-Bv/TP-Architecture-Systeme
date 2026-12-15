@@ -15,5 +15,5 @@ TP1 - Mission 2 - VIP 192.168.56.100 (www.oreade.lab)
 ### adm : curl -s http://192.168.56.100/ | grep -o 'Servi par.*'
 Servi par : <strong>n1</strong></p>
 
-=> VIP presente sur n1 uniquement (MASTER, priorite 150), n2 en BACKUP (priorite 100).
-=> Depuis le PC hote : Invoke-WebRequest http://192.168.56.100/ -> X-Served-By: n1
+=> VIP présente sur n1 uniquement (MASTER, priorité 150), n2 en BACKUP (priorité 100).
+=> Depuis le PC hôte : Invoke-WebRequest http://192.168.56.100/ -> X-Served-By: n1

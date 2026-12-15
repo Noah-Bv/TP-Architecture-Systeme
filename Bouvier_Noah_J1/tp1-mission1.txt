@@ -23,8 +23,8 @@ Connection: keep-alive
 X-Served-By: n2
 
 
-Question : un client configure sur n1 est-il protégé par l'existence de n2 ?
-Réponse : Non, le client publie vers l'adresse 192.168.56.11, qui appartient a n1 seul.
-Si n1 tombe, rien ne fait répondre n2 a cette adresse. Deux serveurs identiques ne servent a
-rien tant que l'adresse de publication est liée a une machine ; il faut une adresse
+Question : un client configuré sur n1 est-il protégé par l'existence de n2 ?
+Réponse : Non, le client publie vers l'adresse 192.168.56.11, qui appartient à n1 seul.
+Si n1 tombe, rien ne fait répondre n2 à cette adresse. Deux serveurs identiques ne servent à
+rien tant que l'adresse de publication est liée à une machine ; il faut une adresse
 indépendante des nœuds, d'où la mission 2.
