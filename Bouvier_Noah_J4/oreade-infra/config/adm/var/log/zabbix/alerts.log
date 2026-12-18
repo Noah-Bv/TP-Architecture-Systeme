@@ -1,0 +1,28 @@
+2026-12-17 12:15:22 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.17 12:15:21 - hote n1 - valeur 0 - evenement 100
+2026-12-17 12:15:35 | astreinte-oreade | PROBLEM [Disaster] OreadeTrack : VIP indisponible pour les clients | debut 2026.12.17 12:15:34 - hote Zabbix server - valeur 0 - evenement 101
+2026-12-17 12:21:47 | astreinte-oreade | RESOLVED [Disaster] OreadeTrack : VIP indisponible pour les clients | resolu 2026.12.17 12:21:47 apres 6m 13s - hote Zabbix server - evenement 101
+2026-12-17 12:21:51 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.17 12:21:51 apres 6m 30s - hote n1 - evenement 100
+2026-12-17 12:24:54 | astreinte-oreade | PROBLEM [Average] OreadeTrack : version servie differente de la version attendue | debut 2026.12.17 12:24:54 - hote Zabbix server - valeur 1.0 - evenement 133
+2026-12-17 12:27:10 | astreinte-oreade | RESOLVED [Average] OreadeTrack : version servie differente de la version attendue | resolu 2026.12.17 12:27:09 apres 2m 15s - hote Zabbix server - evenement 133
+2026-12-17 14:16:21 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.17 14:16:21 - hote n1 - valeur 0 - evenement 160
+2026-12-17 14:16:34 | astreinte-oreade | PROBLEM [Disaster] OreadeTrack : VIP indisponible pour les clients | debut 2026.12.17 14:16:34 - hote Zabbix server - valeur 0 - evenement 161
+2026-12-17 14:17:02 | astreinte-oreade | RESOLVED [Disaster] OreadeTrack : VIP indisponible pour les clients | resolu 2026.12.17 14:17:02 apres 28s - hote Zabbix server - evenement 161
+2026-12-17 14:17:06 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.17 14:17:06 apres 45s - hote n1 - evenement 160
+2026-12-18 10:03:21 | astreinte-oreade | PROBLEM [Average] Cluster oreade-ha degrade : un noeud manque | debut 2026.12.18 10:03:20 - hote n1 - valeur 0 - evenement 167
+2026-12-18 10:03:33 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.18 10:03:33 - hote n1 - valeur 0 - evenement 175
+2026-12-18 10:03:35 | astreinte-oreade | PROBLEM [Disaster] OreadeTrack : VIP indisponible pour les clients | debut 2026.12.18 10:03:34 - hote Zabbix server - valeur 0 - evenement 178
+2026-12-18 10:03:36 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.18 10:03:36 apres 3s - hote n1 - evenement 175
+2026-12-18 10:03:37 | astreinte-oreade | RESOLVED [Average] Cluster oreade-ha degrade : un noeud manque | resolu 2026.12.18 10:03:37 apres 17s - hote n1 - evenement 167
+2026-12-18 10:03:47 | astreinte-oreade | RESOLVED [Disaster] OreadeTrack : VIP indisponible pour les clients | resolu 2026.12.18 10:03:47 apres 13s - hote Zabbix server - evenement 178
+2026-12-18 10:28:37 | astreinte-oreade | PROBLEM [Disaster] OreadeTrack : VIP indisponible pour les clients | debut 2026.12.18 10:28:37 - hote Zabbix server - valeur 200 - evenement 221
+2026-12-18 10:29:07 | astreinte-oreade | RESOLVED [Disaster] OreadeTrack : VIP indisponible pour les clients | resolu 2026.12.18 10:29:07 apres 30s - hote Zabbix server - evenement 221
+2026-12-18 10:33:25 | astreinte-oreade | PROBLEM [Average] Cluster oreade-ha degrade : un noeud manque | debut 2026.12.18 10:33:22 - hote n1 - valeur 1 - evenement 235
+2026-12-18 10:33:25 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.18 10:33:23 - hote n1 - valeur 1 - evenement 236
+2026-12-18 10:38:37 | astreinte-oreade | RESOLVED [Average] Cluster oreade-ha degrade : un noeud manque | resolu 2026.12.18 10:38:37 apres 5m 15s - hote n1 - evenement 235
+2026-12-18 10:38:53 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.18 10:38:53 apres 5m 30s - hote n1 - evenement 236
+2026-12-18 10:41:06 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.18 10:41:06 - hote n1 - valeur 0 - evenement 245
+2026-12-18 10:41:07 | astreinte-oreade | PROBLEM [Disaster] OreadeTrack : VIP indisponible pour les clients | debut 2026.12.18 10:41:07 - hote Zabbix server - valeur 200 - evenement 246
+2026-12-18 10:41:08 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.18 10:41:08 apres 2s - hote n1 - evenement 245
+2026-12-18 10:44:22 | astreinte-oreade | RESOLVED [Disaster] OreadeTrack : VIP indisponible pour les clients | resolu 2026.12.18 10:44:22 apres 3m 15s - hote Zabbix server - evenement 246
+2026-12-18 10:46:06 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.18 10:46:06 - hote n1 - valeur 1 - evenement 265
+2026-12-18 10:46:08 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.18 10:46:08 apres 2s - hote n1 - evenement 265

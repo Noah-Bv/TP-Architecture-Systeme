@@ -1,0 +1,52 @@
+Projet J4 - Lot 1 - serveur Zabbix 7.0 sur adm
+==============================================
+$ zabbix_server -V | head -1
+zabbix_server (Zabbix) 7.0.32
+
+$ systemctl is-active zabbix-server zabbix-agent2 mariadb nginx php8.2-fpm
+active
+active
+active
+active
+active
+
+$ ss -lntp | grep -E ':(10050|10051|8080|3306) '   (colonne processus abregee au premier nom)
+LISTEN 0      4096         0.0.0.0:10051      0.0.0.0:    zabbix_server
+LISTEN 0      80         127.0.0.1:3306       0.0.0.0:    mariadbd
+LISTEN 0      511          0.0.0.0:8080       0.0.0.0:    nginx
+LISTEN 0      4096               :10050            :    zabbix_agent2
+LISTEN 0      4096            [::]:10051         [::]:    zabbix_server
+
+$ tail -n 25 /var/log/zabbix/zabbix_server.log
+ 12909:20261217:114549.454 [discovery worker #1] thread started [discovery worker #1]
+ 12909:20261217:114549.454 [discovery worker #2] thread started [discovery worker #2]
+ 12980:20261217:114549.454 server #42 started [availability manager #1]
+ 12909:20261217:114549.457 [discovery worker #3] thread started [discovery worker #3]
+ 12909:20261217:114549.458 [discovery worker #4] thread started [discovery worker #4]
+ 12909:20261217:114549.465 [discovery worker #5] thread started [discovery worker #5]
+ 12981:20261217:114549.465 server #43 started [trigger housekeeper #1]
+ 12982:20261217:114549.477 server #44 started [odbc poller #1]
+ 12983:20261217:114549.519 server #45 started [http agent poller #1]
+ 12983:20261217:114549.524 thread started
+ 12994:20261217:114549.566 server #46 started [agent poller #1]
+ 12994:20261217:114549.573 thread started
+ 12995:20261217:114549.573 server #47 started [snmp poller #1]
+ 12995:20261217:114549.597 thread started
+ 12996:20261217:114549.604 server #48 started [configuration syncer worker #1]
+ 13015:20261217:114549.643 server #50 started [proxy group manager #1]
+ 13014:20261217:114549.657 server #49 started [internal poller #1]
+ 12910:20261217:114549.742 item "Zabbix server:zabbix[process,snmp trapper,avg,busy]" became not supported: No "snmp trapper" processes started.
+ 12910:20261217:114549.743 item "Zabbix server:zabbix[process,ipmi manager,avg,busy]" became not supported: No "ipmi manager" processes started.
+ 12910:20261217:114549.863 item "Zabbix server:zabbix[process,vmware collector,avg,busy]" became not supported: No "vmware collector" processes started.
+ 12994:20261217:114550.586 Zabbix agent item "system.cpu.util[,system]" on host "Zabbix server" failed: first network error, wait for 15 seconds
+ 12910:20261217:114555.984 item "Zabbix server:zabbix[vmware,buffer,pused]" became not supported: No "vmware collector" processes started.
+ 12910:20261217:114558.925 item "Zabbix server:zabbix[process,report writer,avg,busy]" became not supported: No "report writer" processes started.
+ 12910:20261217:114559.983 item "Zabbix server:zabbix[process,report manager,avg,busy]" became not supported: No "report manager" processes started.
+ 12994:20261217:114606.571 enabling Zabbix agent checks on host "Zabbix server": interface became available
+
+$ mysql -uroot -N -e "SELECT COUNT(*) AS tables_zabbix FROM information_schema.tables WHERE table_schema='zabbix'"
+203
+
+$ curl -s -o /dev/null -w '%{http_code}\n' http://192.168.56.10:8080/
+200
+

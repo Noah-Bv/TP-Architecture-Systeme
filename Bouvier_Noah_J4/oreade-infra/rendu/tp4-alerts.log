@@ -1,0 +1,6 @@
+Extrait de /var/log/zabbix/alerts.log - test de bout en bout du 2026-12-17
+panne provoquee : pcs resource disable oreade_web, puis pcs resource enable oreade_web
+2026-12-17 12:15:22 | astreinte-oreade | PROBLEM [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | debut 2026.12.17 12:15:21 - hote n1 - valeur 0 - evenement 100
+2026-12-17 12:15:35 | astreinte-oreade | PROBLEM [Disaster] OreadeTrack : VIP indisponible pour les clients | debut 2026.12.17 12:15:34 - hote Zabbix server - valeur 0 - evenement 101
+2026-12-17 12:21:47 | astreinte-oreade | RESOLVED [Disaster] OreadeTrack : VIP indisponible pour les clients | resolu 2026.12.17 12:21:47 apres 6m 13s - hote Zabbix server - evenement 101
+2026-12-17 12:21:51 | astreinte-oreade | RESOLVED [High] Split-brain suspecte : VIP portee par 0 ou 2 noeuds | resolu 2026.12.17 12:21:51 apres 6m 30s - hote n1 - evenement 100

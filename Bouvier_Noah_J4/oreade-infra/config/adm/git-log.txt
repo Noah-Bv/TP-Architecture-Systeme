@@ -1,0 +1,9 @@
+$ git log --oneline
+cd4c0f2 Rendu projet J4-J5 : bouvier-noah
+3dab0c8 Rendu projet J4-J5 : bouvier-noah
+b2c50bc Rendu projet J4-J5 : bouvier-noah
+8532e67 Rendu projet J4-J5 : bouvier-noah
+b5ad949 Role monitoring : agent Zabbix 2 et sondes du cluster (cluster.nodes.online, cluster.vip.local)
+0126399 Secret cluster chiffre
+640a317 OreadeTrack 1.1 - rolling update
+1f565d0 Role web Oreade - etat de reference v1.0

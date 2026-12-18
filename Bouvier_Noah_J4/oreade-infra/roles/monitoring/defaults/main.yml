@@ -1,0 +1,6 @@
+# Serveur Zabbix (adm) autorise a interroger l'agent (passif, port 10050) et a recevoir ses envois (actif, 10051)
+zabbix_server_ip: 192.168.56.10
+zabbix_release_url: https://repo.zabbix.com/zabbix/7.0/debian/pool/main/z/zabbix-release/zabbix-release_latest_7.0+debian12_all.deb
+# Interface portant la VIP du cluster
+oreade_cluster_iface: enp0s8
+oreade_vip: 192.168.56.100
